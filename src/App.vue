@@ -58,6 +58,7 @@ import banner1 from "~/assets/banner1.png";
 import banner4 from "~/assets/banner4.png";
 import bannerApkm from "~/assets/banner-apkm.png";
 import bannerOpenColorHub from "~/assets/banner-opencolorhub.png";
+import bannerTorbuddy from "~/assets/banner-torbuddy.png";
 import Icon from "~/components/Icon.vue";
 import MobileMenu from "~/components/MobileMenu.vue";
 import { isDark, toggleDark } from "~/composables";
@@ -80,7 +81,8 @@ const PAGE_BY_PATH = {
   "/projects/ares": "1-1",
   "/projects/apkm": "1-2",
   "/projects/ata": "1-3",
-  "/projects/opencolorhub": "1-4",
+  "/projects/opencolorhub": "1-3",
+  "/projects/torbuddy": "1-4",
   "/donate": "2",
   "/contact": "3",
 };
@@ -106,6 +108,12 @@ const pages = ref([
         path: "/projects/opencolorhub",
         index: "3",
         img: bannerOpenColorHub,
+      },
+      {
+        label: "Torbuddy",
+        path: "/projects/torbuddy",
+        index: "4",
+        img: bannerTorbuddy,
       },
     ],
   },
