@@ -6,9 +6,10 @@
 
       <p class="lead">
         A desktop app for Colorful AMD motherboards: four-point SmartFan curves on the
-        Nuvoton Super I/O, and 200 LEDs across six RGB channels. Tauri on the front, a Rust
-        core underneath, and the <code>colorctl</code> CLI built from the same crates — so the
-        window and the terminal share one state file instead of fighting over the hardware.
+        Nuvoton Super I/O, 200 LEDs across six RGB channels, and optional GPU lighting.
+        Native windows on the front — no webview — a Rust core underneath, and the
+        <code>colorctl</code> CLI built from the same crates, so the window and the terminal
+        share one state file instead of fighting over the hardware.
       </p>
 
       <div class="btn-row">
@@ -21,6 +22,7 @@
 
       <ul class="hints">
         <li>Windows &amp; Linux</li>
+        <li>Native windows, no webview</li>
         <li>GPL-3.0, no account</li>
         <li>Board identified before any write</li>
       </ul>
@@ -28,9 +30,9 @@
       <figure class="shot hero-shot">
         <img
           src="/opencolorhub/dashboard.png"
-          width="1600"
-          height="1006"
-          alt="OpenColorHub dashboard: motherboard temperature gauge, average duty, total rpm, headers in use, channels lit and the 200-LED frame, with the fan header and lighting tables underneath"
+          width="1240"
+          height="830"
+          alt="OpenColorHub dashboard: the hardware-notes banner above the motherboard temperature gauge, six stat tiles for average duty, total rpm, idle headers, channels lit, curve-driven headers and LEDs lit, and the fan header and lighting tables underneath"
           fetchpriority="high"
         />
         <figcaption>
@@ -65,17 +67,17 @@
           moves three steps or more.
         </p>
         <ul class="ticks">
-          <li>Six headers: CPU, three chassis, pump and AIO — empty sockets are hidden, not shown at 0 rpm</li>
+          <li>Six channels — SYS, CPU and AUX0–3; an empty socket is hidden, not shown at 0 rpm</li>
           <li>Quiet, Standard and Full tilt presets, plus curves you drag yourself</li>
-          <li>The pump is never driven below 60%, manual duty included</li>
+          <li>A pump bound in Settings is floored at 60%, manual duty included</li>
           <li>Live tach and board temperature, with session min, mean and max</li>
         </ul>
       </div>
       <figure class="shot">
         <img
           src="/opencolorhub/fans.png"
-          width="1600"
-          height="1006"
+          width="1240"
+          height="830"
           loading="lazy"
           alt="Fan control screen with the Quiet, Standard and Full tilt preset row and per-header cards showing rpm, duty, a manual slider and an editable four-point SmartFan curve"
         />
@@ -91,22 +93,25 @@
           The Colorful controller is addressed over HID: 18 LEDs on the onboard shroud, one per
           12V RGB header, 60 per 5V ARGB header. Set one colour for the whole machine or go
           channel by channel, pick a brightness, and the frame preview shows exactly what the
-          controller receives — ten packets of twenty LEDs.
+          controller receives — ten packets of twenty LEDs. GPU lighting is an optional extra:
+          an ASRock Radeon or Arc card exposes its own ARGB header, top/edge and fan zones over a
+          separate I²C bus, matched to one of 49 card profiles.
         </p>
         <ul class="ticks">
           <li>Onboard 18 · two 12V headers · three 5V ARGB headers at 60 each</li>
-          <li>Global colour with six presets, or per-channel colour and level</li>
+          <li>Global colour for all six channels, or per-channel colour and level</li>
           <li>Lighting presets store colour, brightness and on/off — never the fans</li>
+          <li>Optional GPU zones: ARGB header, top/edge and fan LEDs on 49 ASRock Radeon and Arc cards</li>
           <li>No driver and no elevation on Windows: SetupAPI plus <code>hid.dll</code></li>
         </ul>
       </div>
       <figure class="shot">
         <img
           src="/opencolorhub/leds.png"
-          width="1600"
-          height="1006"
+          width="1240"
+          height="830"
           loading="lazy"
-          alt="Lighting screen: global colour controls at 80% brightness, the 200-LED frame preview and six channel cards with per-channel colour and level"
+          alt="Lighting screen: the Motherboard group with its global colour and brightness, the 200-LED frame preview and six channel cards, each with its own colour swatch, brightness and Apply action"
         />
       </figure>
     </section>
@@ -127,17 +132,17 @@
         <ul class="ticks">
           <li>The verdict travels with every telemetry snapshot: Dashboard, Settings, About and the CLI</li>
           <li>Curves validated in the UI, the CLI and the service: four points, ascending temperatures, 0–100%</li>
-          <li>Administrator rights through the Windows manifest and a UAC prompt — no hidden scheduled task</li>
-          <li>Updates checked against the release's <code>SHA256SUMS</code>, and rolled back if the swap fails</li>
+          <li>Per-user installer; the app asks for administrator at launch so fan control can open PawnIO immediately</li>
+          <li>Updates verified against <code>latest.json</code> — app id, version, HTTPS URL and the archive's SHA-256 — before anything is replaced</li>
         </ul>
       </div>
       <figure class="shot">
         <img
           src="/opencolorhub/about.png"
-          width="1600"
-          height="1006"
+          width="1240"
+          height="830"
           loading="lazy"
-          alt="About screen listing the detected board, BIOS version and the catalogue match that decides whether hardware writes are allowed"
+          alt="About screen: the detected board and BIOS, the catalogue match that decides whether hardware writes are allowed, the build details and the paths this install keeps its settings and state in"
         />
       </figure>
     </section>
@@ -156,17 +161,17 @@
         </p>
         <ul class="ticks">
           <li>Catalogue pulled from the public site, not the token-gated client API</li>
-          <li>Downloads land where you choose; no installer is executed</li>
+          <li>Files are saved to the app's data folder; nothing is run for you</li>
           <li>Longest name match wins, so a revision suffix does not hide the board</li>
         </ul>
       </div>
       <figure class="shot">
         <img
           src="/opencolorhub/drivers.png"
-          width="1600"
-          height="1006"
+          width="1240"
+          height="830"
           loading="lazy"
-          alt="Drivers screen listing the downloads Colorful publishes for the detected board, each with a download action and none of them executable by the app"
+          alt="Drivers screen: a firmware-update banner, then the BIOS and driver files Colorful publishes for the detected board, each with a Download action and none of them executable by the app"
         />
       </figure>
     </section>
@@ -196,8 +201,9 @@
           <h2>Install</h2>
         </div>
         <p>
-          Both architectures are x64. The portable zip keeps <code>config/</code> and
-          <code>data/</code> beside the executable, so it travels on a stick with its settings.
+          Windows and Linux builds are x64. The Windows installer stays per-user; the portable
+          zip keeps <code>config/</code> and <code>data/</code> beside the executable, so it
+          travels on a stick with its settings.
         </p>
       </div>
 
@@ -220,8 +226,18 @@
         PawnIO — the signed driver Windows needs for fan writes — is <strong>not</strong>
         bundled. On first launch the app fetches PawnIO's own installer from its releases, checks
         it against a pinned SHA-256 and runs it, so the installer UI and the UAC prompt are
-        what you see. On Linux, real hardware needs root or <code>CAP_SYS_RAWIO</code>. There is
-        no macOS build: the Super I/O path is Linux and Windows only.
+        what you see. The packaged app requests administrator at launch so fan control can open
+        PawnIO immediately; lighting, drivers and telemetry do not need those rights. On Linux,
+        fan control needs root or <code>CAP_SYS_RAWIO</code>, while the package's udev rule grants
+        the logged-in user the controller's <code>hidraw</code> node. There is no macOS build:
+        the Super I/O path is Linux and Windows only.
+      </p>
+
+      <p class="install-note">
+        On Debian or Ubuntu the CLI is a package:
+        <code>sudo apt install ./opencolorhub-cli_*_amd64.deb</code>. It brings
+        <code>colorctl</code>, bash/zsh/fish completions and the udev rule that lets the
+        logged-in user drive RGB without root.
       </p>
     </section>
 
@@ -272,12 +288,12 @@ const url = "https://msartore.dev/projects/opencolorhub";
 
 const title = "OpenColorHub — fan and ARGB control for Colorful AMD boards";
 const description =
-  "Open-source Windows and Linux app for Colorful motherboards: four-point SmartFan curves on the Nuvoton Super I/O, 200 LEDs across six RGB channels, board detection before any register write, and a colorctl CLI sharing one state file.";
+  "Open-source Windows and Linux app for Colorful AMD boards: SmartFan curves, 200 LEDs across six channels, optional GPU lighting, board detection before any write, and a colorctl CLI. Native Shell app — native windows, no webview.";
 
 const extras = [
   {
     title: "Tray first",
-    body: "Closing the window hides it; Quit is the only real exit, and startup with the OS is a switch.",
+    body: "Closing the window hides it into the tray; Quit is the only real exit, and starting with the OS is a switch.",
     icon: "window",
   },
   {
@@ -298,7 +314,7 @@ const extras = [
   {
     title: "CCTL state",
     body: "The 35-byte lighting blob is identical to upstream, so an existing /var/lib/colorctl/rgb.state keeps working.",
-    icon: "repeat",
+    icon: "lock",
   },
   {
     title: "Backend, named",
@@ -306,14 +322,14 @@ const extras = [
     icon: "check",
   },
   {
-    title: "Updates with a rollback",
-    body: "The check runs at launch, the download is verified against SHA256SUMS, and a failed copy puts the old binary back.",
+    title: "Updates, on demand",
+    body: "Settings → Updates shows the release notes, then downloads and restarts only when you press the button.",
     icon: "download",
   },
   {
-    title: "Six headers",
-    body: "CPU, CHA1–3, pump and AIO. A header that never reports a tach is hidden instead of counted as 0 rpm.",
-    icon: "fan",
+    title: "Wakes and restores",
+    body: "Suspend power-cycles the RGB bus and resets the Super I/O; the app notices and re-pushes the lighting frame and every curve this session set.",
+    icon: "repeat",
   },
 ];
 
@@ -323,15 +339,18 @@ const platforms = [
     requirement: "10 / 11 · x64 · PawnIO for fan writes",
     formats: [
       { label: "Installer", ext: ".exe" },
-      { label: "MSI", ext: ".msi" },
       { label: "Portable", ext: ".zip" },
     ],
   },
   {
     name: "Linux",
-    requirement: "x64 · GTK 3 · WebKitGTK · root or CAP_SYS_RAWIO",
+    requirement: "x64 · root or CAP_SYS_RAWIO for fan control",
+    formats: [{ label: "Tarball", ext: ".tar.gz" }],
+  },
+  {
+    name: "colorctl CLI",
+    requirement: "Linux x64 · udev rule included",
     formats: [
-      { label: "AppImage", ext: ".AppImage" },
       { label: "Debian", ext: ".deb" },
       { label: "Tarball", ext: ".tar.gz" },
     ],
@@ -345,7 +364,7 @@ const faq = [
   },
   {
     q: "Do I need Colorful's iGame Center?",
-    a: "No. OpenColorHub is independent and runs without the vendor client. It installs no background service, no scheduled task and no telemetry; administrator rights come from the executable's manifest and a UAC prompt you can decline.",
+    a: "No. OpenColorHub is independent and runs without the vendor client. It installs no background service and collects no telemetry; a sign-in task exists only if you turn on Start with the OS. The packaged app asks Windows for administrator at launch so fan control can open PawnIO immediately, and declining that prompt closes it — lighting, drivers and telemetry do not need the rights.",
   },
   {
     q: "Why does Windows need a driver for fans?",
@@ -359,6 +378,14 @@ const faq = [
     q: "Is it safe to write a curve to my board?",
     a: "The board is identified from SMBIOS and the Super I/O chip ID is probed before any write, so a chip that does not answer is never programmed. The pump is floored at 60% and every curve is validated. Beyond that: writing fan curves on a board nobody has verified is at your own risk, and the GPL-3.0 licence says the authors are not liable.",
   },
+  {
+    q: "Is it still a Tauri app?",
+    a: "No. The desktop app was rebuilt on Native Shell: native windows on Windows and Linux, no WebView and no npm/Vite frontend. The Rust core and the colorctl CLI are the same crates as before. Because the old updater moved a single .exe, an existing Tauri install needs one manual install; after that latest.json drives updates from inside the app.",
+  },
+  {
+    q: "Does it control GPU lighting too?",
+    a: "Optionally. ASRock Radeon and Intel Arc cards expose their own ARGB header, top/edge and fan zones through a Nuvoton controller on the card's I²C bus — 49 models are profiled. It is off by default; Settings → Safety → GPU LED control turns it on, and the Lighting screen then shows a GPU group next to the motherboard.",
+  },
 ];
 
 useHead({
@@ -369,7 +396,7 @@ useHead({
     {
       name: "keywords",
       content:
-        "OpenColorHub, colorful motherboard fan control, argb control windows, linux fan control, nuvoton super io, nct5584d, 0xd121, smartfan curve, pawnio, hid rgb, colorctl, igame center alternative, open source fan controller",
+        "OpenColorHub, colorful motherboard fan control, argb control windows, linux fan control, nuvoton super io, nct5584d, 0xd121, smartfan curve, pawnio, hid rgb, colorctl, native shell, gpu led control, asrock argb, igame center alternative, open source fan controller",
     },
     { property: "og:type", content: "website" },
     { property: "og:site_name", content: "msartore.dev" },
@@ -406,14 +433,17 @@ useHead({
         author: { "@type": "Person", name: "Massimiliano Sartore" },
         offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
         featureList: [
+          "Native Shell desktop app with native windows and no webview",
           "Four-point SmartFan curves per fan header on the Nuvoton Super I/O",
-          "Manual fan duty with a 60% pump floor",
+          "Manual fan duty with a 60% floor on a bound pump",
           "200 LEDs across six RGB channels",
+          "Optional GPU LED zones on ASRock Radeon and Intel Arc cards",
           "Per-channel colour, brightness and global lighting presets",
           "Board identification from SMBIOS with four confidence levels",
           "Super I/O chip-ID probe before any register write",
           "PawnIO, HWiNFO read-only and simulator backends",
           "colorctl CLI sharing the same CCTL state file",
+          "Lighting and curves re-applied after suspend",
           "Portable mode and a tray-first window",
         ],
       }),
@@ -444,16 +474,3 @@ useHead({
   ],
 });
 </script>
-
-<style scoped lang="scss">
-/* two platforms ship today, not three */
-.platforms {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-@media (max-width: 900px) {
-  .platforms {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-</style>
