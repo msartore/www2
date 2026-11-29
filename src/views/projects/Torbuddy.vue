@@ -177,9 +177,9 @@
       <details>
         <summary>Is Torbuddy free?</summary>
         <p>
-          Yes. The app is free and the current release does not display advertising. Usage
-          analytics and crash reports are optional, off by default, and can be changed in
-          Account → Privacy.
+          Yes. The app is free and supported by Google AdMob advertising. Usage
+          analytics and crash reports are optional, off by default, and can be
+          changed in Account → Privacy.
         </p>
       </details>
       <details>
@@ -255,7 +255,7 @@ const description =
 const faq = [
   {
     q: "Is Torbuddy free?",
-    a: "Yes. The app is free and the current release does not display advertising. Usage analytics and crash reports are optional, off by default, and can be changed in Account → Privacy.",
+    a: "Yes. The app is free and supported by Google AdMob advertising. Usage analytics and crash reports are optional, off by default, and can be changed in Account → Privacy.",
   },
   {
     q: "Does Torbuddy provide or host downloads?",

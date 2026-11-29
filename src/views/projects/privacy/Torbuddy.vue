@@ -34,12 +34,13 @@
     Auto Backup is disabled for the Application.
   </p>
   <p>
-    The Application does not sell your personal data. Usage analytics and crash
-    reports are provided by Google Firebase, are <strong>off by default</strong>,
-    and run only if you turn them on during the first-run privacy choices or
-    later in <strong>Account → Privacy</strong>. The Google Mobile Ads SDK is
-    included in the Application but is not active: no ads are requested or
-    displayed.
+    The Application does not sell your personal data. It is supported by
+    advertising served by Google AdMob. Where required, ad consent is managed
+    through Google's User Messaging Platform (UMP) before personalized ads are
+    shown. Usage analytics and crash reports are provided by Google Firebase,
+    are <strong>off by default</strong>, and run only if you turn them on during
+    the first-run privacy choices or later in
+    <strong>Account → Privacy</strong>.
   </p>
 
   <h2>Signing in with your TorBox account</h2>
@@ -180,8 +181,9 @@
     manifest, such as access to the advertising ID, app-install attribution,
     wake locks and ad-services APIs. Those permissions are used by the Google
     services described in this policy, not by the Service Provider. Firebase
-    Analytics is configured not to collect the Android advertising ID, and no
-    ads are requested in the current release.
+    Analytics is configured not to collect the Android advertising ID. AdMob
+    uses the Android advertising ID and app set ID for advertising as described
+    below.
   </p>
   <p>
     The Application does not request access to precise location, contacts,
@@ -233,21 +235,41 @@
     deleted.
   </p>
 
-  <h3>Google Mobile Ads (included but not active)</h3>
+  <h3>Google Mobile Ads (AdMob) and advertising</h3>
 
   <p>
-    The current release does not display advertising and does not request ads.
-    The Google Mobile Ads SDK is bundled with a test application ID, but it is
-    not initialised and no ad request is made. Because ads are not requested,
-    no advertising ID or ad-interaction data is collected by the Application.
+    The Application displays advertising served by Google AdMob. To serve,
+    personalize and measure ads, cap frequency and prevent invalid traffic and
+    fraud, AdMob may collect and share:
   </p>
+  <ul>
+    <li>your Android advertising ID and app set ID;</li>
+    <li>
+      your IP address, from which Google may estimate your approximate,
+      city-level location;
+    </li>
+    <li>
+      device and operating-system information, such as the device model, OS
+      version, app version, language and locale;
+    </li>
+    <li>
+      app interactions and ad interactions, such as app launches, ad
+      impressions, taps and video views;
+    </li>
+    <li>diagnostic information, such as crash logs, launch time and hang rate.</li>
+  </ul>
   <p>
-    If a future version enables advertising, this policy will be updated before
-    ads are shown and, where required, a Google-certified consent message and an
-    opt-out mechanism will be provided. AdMob would then receive information
-    such as your advertising ID, IP address and approximate location, device and
-    operating-system information, and how you interact with ads, to serve and
-    measure ads and prevent fraud.
+    AdMob may share this information with Google and its advertising partners
+    under Google's policies. For ad serving, measurement and fraud prevention,
+    Google and its partners may act as independent controllers under their own
+    privacy policies. Where required, including in the European Economic Area,
+    the United Kingdom and Switzerland, a Google-certified consent message is
+    presented before personalized advertising and the use of advertising
+    identifiers. Where the consent options are available, you can change your
+    choices in the Application. You can also reset or delete your advertising ID
+    and opt out of personalized advertising in your Android settings. If you opt
+    out of personalized ads, you may still see non-personalized ads that use
+    limited data for frequency capping, measurement and fraud prevention.
   </p>
 
   <p>
@@ -286,10 +308,11 @@
       It does not track your browsing history or the other apps installed on
       your device.
     </li>
-    <li>It does not sell your personal data or share it for payment.</li>
     <li>
-      It does not share personal information for cross-context behavioral
-      advertising.
+      It does not sell your personal data or share it for payment. When ads are
+      shown, AdMob may share ad-related identifiers as described above; you can
+      opt out of personalized ads through the consent choices and Android ad
+      settings.
     </li>
     <li>
       It does not use automated decision-making that produces legal or
@@ -309,16 +332,22 @@
   </p>
   <ul>
     <li>
-      <strong>Consent</strong>: usage analytics through Firebase Analytics and
-      crash reporting through Firebase Crashlytics. Both are off by default and
-      can be enabled or disabled at any time in
-      <strong>Account → Privacy</strong>. You may withdraw consent at any time
-      without affecting processing carried out before withdrawal.
+      <strong>Consent</strong>: personalized advertising and the use of
+      advertising identifiers and similar technologies through Google's consent
+      message where required; usage analytics through Firebase Analytics; and
+      crash reporting through Firebase Crashlytics. Analytics and crash reports
+      are off by default and can be enabled or disabled at any time in
+      <strong>Account → Privacy</strong>. Ad consent choices can be changed
+      through the consent options and your Android ad settings. You may withdraw
+      consent at any time without affecting processing carried out before
+      withdrawal.
     </li>
     <li>
-      <strong>Legitimate interests</strong>: keeping the Application secure,
-      preventing abuse, and responding to messages you send, where those
-      interests are not overridden by your rights.
+      <strong>Legitimate interests</strong>: delivering non-personalized ads,
+      frequency capping, ad measurement, preventing invalid traffic and fraud,
+      keeping the Application secure, preventing abuse, and responding to
+      messages you send, where those interests are not overridden by your
+      rights.
     </li>
     <li>
       <strong>Legal obligation</strong>: where processing is required by
@@ -358,6 +387,11 @@
       Google for a limited period, currently 90 days, and is then deleted.
     </li>
     <li>
+      When ads are shown, Google retains advertising and ad-interaction data
+      according to its Privacy Policy and advertising retention schedules, after
+      which it is deleted or anonymized.
+    </li>
+    <li>
       If you email the Service Provider, the correspondence is kept only as long
       as needed to handle your request, and longer where required by law.
     </li>
@@ -370,8 +404,9 @@
     delete, restrict, or object to the processing of your personal data, to
     receive a portable copy, to withdraw consent, and to lodge a complaint with
     a data-protection authority. You can exercise these rights by contacting
-    <a href="mailto:me@msartore.dev">me@msartore.dev</a>, or by changing the
-    analytics and crash-report choices in <strong>Account → Privacy</strong>.
+    <a href="mailto:me@msartore.dev">me@msartore.dev</a>, by changing the
+    analytics and crash-report choices in <strong>Account → Privacy</strong>,
+    or, where available, through the ad consent options in the Application.
     The Service Provider may ask you to verify your identity and will respond
     within the time required by law, generally one month.
   </p>
@@ -398,6 +433,13 @@
       stops future collection. You can also ask the Service Provider to request
       deletion of data associated with your installation; Google's retention
       periods still apply.
+    </li>
+    <li>
+      <strong>Advertising.</strong> AdMob data is held by Google. You can change
+      your consent choices in the Application, reset or delete your advertising
+      ID and opt out of personalized advertising in Android settings, and ask
+      Google or the Service Provider to delete or limit advertising data.
+      Opting out of personalized ads does not remove all ads.
     </li>
     <li>
       <strong>Correspondence.</strong> Emails you send can be deleted on
@@ -435,19 +477,21 @@
   <h3>Categories of personal information</h3>
 
   <p>
-    When you enable usage analytics or crash reports, the Service Provider may
-    process the following categories of personal information:
+    When you enable usage analytics or crash reports, or when the Application
+    shows ads, the Service Provider and Google may process the following
+    categories of personal information:
   </p>
   <ul>
     <li>
       <strong>Identifiers</strong>: a Firebase installation ID, an app-instance
-      ID, and your IP address.
+      ID, an Android advertising ID, an app set ID, and your IP address.
     </li>
     <li>
       <strong>Internet or other electronic network activity information</strong>:
       app lifecycle events such as first open, session start, app update and app
-      removal; the terms-acceptance and privacy-choice events; and, when crash
-      reports are on, crash logs, stack traces and diagnostic logs.
+      removal; the terms-acceptance, privacy-choice and ad-consent events; ad
+      impressions, taps and video views; and, when crash reports are on, crash
+      logs, stack traces and diagnostic logs.
     </li>
     <li>
       <strong>Device and app information</strong>: device model, operating-system
@@ -467,17 +511,17 @@
     California law.
   </p>
 
-  <h3>No sale or sharing for targeted advertising</h3>
+  <h3>No sale; sharing for targeted advertising</h3>
 
   <p>
     The Service Provider does not sell personal information for money or other
-    valuable consideration and does not share personal information for
-    cross-context behavioral advertising as defined by California law. The
-    Google Mobile Ads SDK is included but not initialised in the current
-    release, and no ads are requested. If advertising is enabled in a future
-    version, an opt-out mechanism will be provided before any personal
-    information is shared for targeted advertising, and this policy will be
-    updated first.
+    valuable consideration. When ads are shown, Google AdMob may share
+    identifiers, approximate location, app interactions and diagnostics for
+    cross-context behavioral advertising (targeted ads), ad measurement and
+    fraud prevention. You can opt out of personalized advertising through the ad
+    consent choices in the Application and through your Android ad settings,
+    including resetting or deleting your advertising ID and opting out of
+    personalized ads. If you opt out, you may still see non-personalized ads.
   </p>
 
   <h3>Your US privacy rights</h3>
@@ -489,7 +533,8 @@
     <li>correct inaccurate personal information;</li>
     <li>
       opt out of the sale or sharing of personal information for targeted
-      advertising (not currently applicable, as no sale or sharing occurs);
+      advertising through the ad consent choices and Android ad settings;
+      opting out may still result in non-personalized ads;
     </li>
     <li>
       limit the use and disclosure of sensitive personal information (not
@@ -524,8 +569,8 @@
     respond within the applicable statutory period, generally 45 days and
     extendable where permitted. Because the Service Provider does not hold your
     name or TorBox account details, some requests are fulfilled through the
-    in-app controls (turn off analytics or crash reports, sign out, uninstall)
-    or by directing you to TorBox for account data.
+    in-app controls (change ad consent, turn off analytics or crash reports,
+    sign out, uninstall) or by directing you to TorBox for account data.
   </p>
 
   <h2>Children</h2>
@@ -573,7 +618,7 @@
     <a href="mailto:me@msartore.dev">me@msartore.dev</a>.
   </p>
 
-  <p>This Privacy Policy is effective as of 2026-11-28.</p>
+  <p>This Privacy Policy is effective as of 2026-11-29.</p>
 
   <h2>Contact</h2>
 

@@ -136,7 +136,7 @@
         rel="noopener noreferrer"
         >Google AdMob Terms</a
       >
-      if advertising is enabled in a future version.
+      for advertising served by Google AdMob.
     </li>
   </ul>
   <p>
@@ -149,13 +149,16 @@
   <h2>Advertising and changes to the service</h2>
 
   <p>
-    The Application is currently free of charge and does not display
-    advertising. Usage analytics and crash reports are optional, start disabled,
-    and can be turned on or off during the first-run privacy choices or later in
-    <strong>Account → Privacy</strong>. The Service Provider may introduce
-    advertising, paid features, or other changes in a future version. Any such
-    change will be described in the Application or the store listing, and
-    consent will be requested where the law requires it.
+    The Application is free of charge and supported by advertising served by
+    Google AdMob. Ads may be personalized or non-personalized; where required,
+    consent is requested through Google's consent message before personalized
+    ads are shown, and you can change your choices through the available consent
+    options and your Android ad settings. Usage analytics and crash reports are
+    optional, start disabled, and can be turned on or off during the first-run
+    privacy choices or later in <strong>Account → Privacy</strong>. The Service
+    Provider may introduce paid features or other changes in a future version.
+    Any such change will be described in the Application or the store listing,
+    and consent will be requested where the law requires it.
   </p>
   <p>
     The Service Provider may modify, suspend, or discontinue the Application or
@@ -293,7 +296,7 @@
     effect is deemed acceptance of the updated Terms.
   </p>
 
-  <p>These Terms and Conditions are effective as of 2026-11-28.</p>
+  <p>These Terms and Conditions are effective as of 2026-11-29.</p>
 
   <h2>Contact</h2>
 
