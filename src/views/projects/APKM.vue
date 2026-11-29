@@ -20,7 +20,6 @@
             Get it on Google Play
             <span class="btn-note">Free · 1K+ installs</span>
           </a>
-          <a class="btn" href="/projects/apkm/privacy">Privacy policy</a>
         </div>
 
         <ul class="hints">
@@ -222,6 +221,11 @@
       <div>
         <h2>APKM</h2>
         <p>Apache-2.0 · © 2024–{{ year }} Massimiliano Sartore</p>
+        <p class="closing-links">
+          <a href="/projects/apkm/privacy">Privacy policy</a>
+          <span>·</span>
+          <a href="/projects/apkm/terms">Terms</a>
+        </p>
       </div>
       <div class="btn-row">
         <a
@@ -419,6 +423,19 @@ useHead({
 .faq {
   padding: clamp(40px, 6vw, 66px) 0;
   border-top: 1px solid var(--line);
+}
+
+.closing-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.closing-links a {
+  color: var(--accent-2);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent-2-wash);
 }
 
 @media (max-width: 900px) {

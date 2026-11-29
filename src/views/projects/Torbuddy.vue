@@ -20,7 +20,6 @@
             Get it on Google Play
             <span class="btn-note">Free · Android 7+</span>
           </a>
-          <a class="btn" href="/projects/torbuddy/privacy">Privacy policy</a>
         </div>
 
         <ul class="hints">
@@ -137,37 +136,9 @@
       </figure>
     </section>
 
-    <!-- ------------------------------------------------------------ account -->
-    <section id="account" class="feature is-reverse">
-      <div class="feature-copy">
-        <p class="eyebrow">04 — Account</p>
-        <h2>Your plan, without the dashboard.</h2>
-        <p>
-          See your plan, renewal, slots and usage, change plan in the browser, copy your
-          referral code and manage notifications. The optional analytics and crash-report
-          choices live here too, and logging out removes the API key from the device.
-        </p>
-        <ul class="ticks">
-          <li>Plan, expiry, cooldown and extra slots</li>
-          <li>Downloaded, uploaded, ratio and per-engine counts</li>
-          <li>Referral code, account ID and TorBox settings</li>
-          <li>Privacy choices and a clean logout</li>
-        </ul>
-      </div>
-      <figure class="phone">
-        <img
-          src="/torbuddy/account.png"
-          width="620"
-          height="1376"
-          loading="lazy"
-          alt="Account screen with the profile card, plan and slot summary, change plan, details, usage and log out"
-        />
-      </figure>
-    </section>
-
     <!-- ------------------------------------------------------------ also -->
     <section class="also">
-      <p class="eyebrow">05 — Also in the app</p>
+      <p class="eyebrow">04 — Also in the app</p>
       <div class="also-grid">
         <article class="card cell">
           <h3>Player</h3>
@@ -202,7 +173,7 @@
 
     <!-- ------------------------------------------------------------ faq -->
     <section class="faq">
-      <p class="eyebrow">06 — Questions</p>
+      <p class="eyebrow">05 — Questions</p>
       <details>
         <summary>Is Torbuddy free?</summary>
         <p>
@@ -320,8 +291,8 @@ useHead({
     { property: "og:description", content: description },
     { property: "og:url", content: url },
     { property: "og:image", content: "https://msartore.dev/torbuddy/banner.png" },
-    { property: "og:image:width", content: "1280" },
-    { property: "og:image:height", content: "640" },
+    { property: "og:image:width", content: "1200" },
+    { property: "og:image:height", content: "750" },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: title },
     { name: "twitter:description", content: description },
