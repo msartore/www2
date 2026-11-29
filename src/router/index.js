@@ -1,6 +1,5 @@
 import Home from "../views/Home.vue";
 import Contact from "../views/Contact.vue";
-import Donate from "../views/Donate.vue";
 import Atagui from "../views/projects/ATA-GUI.vue";
 import Ata from "../views/projects/ATA.vue";
 import Ares from "../views/projects/Ares.vue";
@@ -29,7 +28,6 @@ export const routes = [
   { path: "/projects/apkm", component: Apkm },
   { path: "/projects/opencolorhub", component: OpenColorHub },
   { path: "/projects/torbuddy", component: Torbuddy },
-  { path: "/donate", component: Donate },
   { path: "/projects/ares/privacy", component: AresPrivacy },
   { path: "/projects/battery-calibrator/privacy", component: BCPrivacy },
   { path: "/projects/battery-calibrator/terms", component: BCPTerms },

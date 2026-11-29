@@ -83,7 +83,6 @@ const PAGE_BY_PATH = {
   "/projects/ata": "1-3",
   "/projects/opencolorhub": "1-3",
   "/projects/torbuddy": "1-4",
-  "/donate": "2",
   "/contact": "3",
 };
 
@@ -117,7 +116,6 @@ const pages = ref([
       },
     ],
   },
-  { index: "2", label: "Donate", path: "/donate" },
   { index: "3", label: "Contact", path: "/contact" },
 ]);
 
@@ -152,8 +150,6 @@ function navigateTo(index) {
   } else {
     const page = pages.value.find((it) => it.index === index);
     if (page?.path) router.push(page.path);
-    else if (index === "2") router.push("/donate");
-    else if (index === "3") router.push("/contact");
   }
 
   isMenuOpen.value = false;
