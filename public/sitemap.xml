@@ -37,6 +37,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://msartore.dev/projects/torbuddy</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://msartore.dev/contact</loc>
     <lastmod>2026-10-31</lastmod>
     <changefreq>yearly</changefreq>
@@ -81,6 +87,18 @@
   <url>
     <loc>https://msartore.dev/projects/apkm/terms</loc>
     <lastmod>2026-10-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://msartore.dev/projects/torbuddy/privacy</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://msartore.dev/projects/torbuddy/terms</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>

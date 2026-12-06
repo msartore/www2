@@ -3,6 +3,13 @@
     <!-- ------------------------------------------------------------ hero -->
     <header class="hero">
       <div class="hero-copy">
+        <img
+          class="brand-mark"
+          src="/torbuddy/mark.png"
+          width="88"
+          height="117"
+          alt=""
+        />
         <h1>Your whole queue,<br />in your pocket.</h1>
 
         <p class="lead">
@@ -293,10 +300,18 @@ useHead({
     { property: "og:image", content: "https://msartore.dev/torbuddy/banner.png" },
     { property: "og:image:width", content: "1200" },
     { property: "og:image:height", content: "750" },
+    {
+      property: "og:image:alt",
+      content: "Torbuddy banner showing the lime lightning buddy and the app home screen",
+    },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: title },
     { name: "twitter:description", content: description },
     { name: "twitter:image", content: "https://msartore.dev/torbuddy/banner.png" },
+    {
+      name: "twitter:image:alt",
+      content: "Torbuddy banner showing the lime lightning buddy and the app home screen",
+    },
   ],
   script: [
     {
@@ -310,6 +325,7 @@ useHead({
         applicationSubCategory: "Download manager client",
         operatingSystem: "Android 7.0 and up",
         installUrl: playUrl,
+        image: "https://msartore.dev/torbuddy/icon.png",
         screenshot: [
           "https://msartore.dev/torbuddy/home.png",
           "https://msartore.dev/torbuddy/files.png",
@@ -364,6 +380,14 @@ useHead({
   grid-template-columns: minmax(0, 1fr) minmax(220px, 288px);
   gap: clamp(32px, 5vw, 72px);
   align-items: start;
+}
+
+.brand-mark {
+  display: block;
+  width: 88px;
+  height: auto;
+  margin-bottom: 18px;
+  filter: drop-shadow(0 14px 30px rgba(0, 0, 0, 0.45));
 }
 
 .phone {
