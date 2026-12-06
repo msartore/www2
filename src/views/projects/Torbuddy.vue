@@ -6,17 +6,17 @@
         <img
           class="brand-mark"
           src="/torbuddy/mark.png"
-          width="88"
-          height="117"
+          width="96"
+          height="96"
           alt=""
         />
         <h1>Your whole queue,<br />in your pocket.</h1>
 
         <p class="lead">
-          Torbuddy is an independent, unofficial client for TorBox. Sign in with your own
-          account and manage torrents, Usenet and web downloads from your phone — add links,
-          check the cache, stream files and keep an eye on slots and usage. The app talks to
-          TorBox directly; no developer server sits in the middle.
+          TorBuddy is an independent, unofficial client for TorBox. Sign in with your own
+          account and manage torrents, Usenet and web downloads from your phone. Add links,
+          check the cache, stream with the built-in player and keep an eye on slots and usage.
+          The app talks to TorBox directly; no developer server sits in the middle.
         </p>
 
         <div class="cta">
@@ -32,7 +32,7 @@
         <ul class="hints">
           <li>Unofficial TorBox client</li>
           <li>Torrents · Usenet · Web</li>
-          <li>No developer server</li>
+          <li>Phone, tablet and foldable</li>
         </ul>
       </div>
 
@@ -40,8 +40,8 @@
         <img
           src="/torbuddy/home.png"
           width="620"
-          height="1376"
-          alt="Torbuddy home screen with combined throughput, active transfers, monthly and slot usage, and items ready on the cloud"
+          height="1378"
+          alt="TorBuddy home screen with combined throughput, active transfers, monthly and slot usage, and items ready on the cloud"
           fetchpriority="high"
         />
       </figure>
@@ -50,7 +50,7 @@
     <!-- ------------------------------------------------------------ strip -->
     <section class="strip" aria-label="About the app">
       <p>
-        Torbuddy is a client, not a service. It does not provide, host or index content:
+        TorBuddy is a client, not a service. It does not provide, host or index content:
         everything it shows comes from <strong>your own TorBox account</strong>, and the app
         calls the TorBox API directly over HTTPS. Your API key is encrypted with the Android
         Keystore and never reaches a developer server. TorBox provides the service under
@@ -64,9 +64,10 @@
         <p class="eyebrow">01 — Files</p>
         <h2>Every download, one list.</h2>
         <p>
-          Torrents, Usenet and web downloads share one hub, with search, a status filter, tag
-          filters and sorting. Select several items for resume, tag or delete, swipe for quick
-          actions, and see cached, expiry and state badges at a glance.
+          Torrents, Usenet and web downloads share one adaptive grid, with search, status and
+          tag filters, sorting and bulk actions. Large libraries stay readable on a phone and
+          spread into columns on a tablet, while the floating navigation island gets out of
+          the way as you scroll.
         </p>
         <ul class="ticks">
           <li>All, Torrents, Usenet and Web in one place</li>
@@ -79,9 +80,9 @@
         <img
           src="/torbuddy/files.png"
           width="620"
-          height="1376"
+          height="1378"
           loading="lazy"
-          alt="Files screen with the All, Torrents, Usenet and Web selector, search, filter and sort controls, and a list of active and cached downloads"
+          alt="TorBuddy Files screen with the All, Torrents, Usenet and Web selector, search, filter and sort controls, download grid and floating navigation island"
         />
       </figure>
     </section>
@@ -107,9 +108,9 @@
         <img
           src="/torbuddy/detail.png"
           width="620"
-          height="1376"
+          height="1378"
           loading="lazy"
-          alt="Item detail screen showing progress, seeds and peers, ratio, availability, transfer metadata, tags and alternative hashes"
+          alt="TorBuddy item detail screen showing progress, seeds and peers, ratio, availability, transfer metadata, tags and alternative hashes"
         />
       </figure>
     </section>
@@ -136,22 +137,52 @@
         <img
           src="/torbuddy/add.png"
           width="620"
-          height="1408"
+          height="1378"
           loading="lazy"
-          alt="Add download sheet with the torrent, Usenet and web tabs, a magnet field, file picker and options for seeding, ZIP and queueing"
+          alt="TorBuddy Add download sheet with the torrent, Usenet and web tabs, a magnet field, file picker and options for seeding, ZIP and queueing"
+        />
+      </figure>
+    </section>
+
+    <!-- ------------------------------------------------------------ account -->
+    <section id="account" class="feature is-reverse">
+      <div class="feature-copy">
+        <p class="eyebrow">04 — Account</p>
+        <h2>Your plan, at a glance.</h2>
+        <p>
+          Open Account for plan, slots, storage and the renewal date, then expand Details or
+          Usage when you need the full picture. Privacy choices, notification permission and
+          the installed app version live here too, with the same quiet footer as the rest of
+          the app.
+        </p>
+        <ul class="ticks">
+          <li>Plan, slots, used storage and renewal date</li>
+          <li>Downloaded, uploaded, ratio and this month's usage</li>
+          <li>Privacy settings, notification permission and ad consent</li>
+          <li>Installed version, copyright and the official sign-out flow</li>
+        </ul>
+      </div>
+      <figure class="phone">
+        <img
+          src="/torbuddy/account.png"
+          width="620"
+          height="1378"
+          loading="lazy"
+          alt="TorBuddy Account screen with the profile, plan and slots, expandable details and usage cards, privacy entry and log out"
         />
       </figure>
     </section>
 
     <!-- ------------------------------------------------------------ also -->
     <section class="also">
-      <p class="eyebrow">04 — Also in the app</p>
+      <p class="eyebrow">05 — Also in the app</p>
       <div class="also-grid">
         <article class="card cell">
           <h3>Player</h3>
           <p>
-            Stream supported video in the built-in Media3 player, with HLS or a direct link,
-            audio and subtitle tracks, and a hand-off to VLC, MX Player or another app.
+            Stream supported video in the built-in Media3 player with embedded audio and
+            subtitle tracks, sibling subtitle files from the same download, speed and aspect
+            controls, gestures, rotation lock and picture-in-picture.
           </p>
         </article>
         <article class="card cell">
@@ -180,19 +211,18 @@
 
     <!-- ------------------------------------------------------------ faq -->
     <section class="faq">
-      <p class="eyebrow">05 — Questions</p>
+      <p class="eyebrow">06 — Questions</p>
       <details>
-        <summary>Is Torbuddy free?</summary>
+        <summary>Is TorBuddy free?</summary>
         <p>
-          Yes. The app is free and supported by Google AdMob advertising. Usage
-          analytics and crash reports are optional, off by default, and can be
-          changed in Account → Privacy.
+          Yes. The app is free and supported by Google AdMob advertising. Usage analytics and
+          crash reports are optional, off by default, and can be changed in Account → Privacy.
         </p>
       </details>
       <details>
-        <summary>Does Torbuddy provide or host downloads?</summary>
+        <summary>Does TorBuddy provide or host downloads?</summary>
         <p>
-          No. Torbuddy is a client: it connects to your own TorBox account and shows what
+          No. TorBuddy is a client: it connects to your own TorBox account and shows what
           TorBox provides. It does not host, index or distribute content, and you need a
           TorBox account to use it. All content and services come from TorBox under its own
           terms.
@@ -210,14 +240,23 @@
       <details>
         <summary>Which Android versions are supported?</summary>
         <p>
-          Android 7.0 and newer, on phones, tablets and foldables. The interface adapts to
-          light and dark themes and to wider screens.
+          Android 7.0 and newer, on phones, tablets, foldables and wide windows. Navigation
+          becomes a rail on larger screens, and rotation does not restart the current screen or
+          playback.
         </p>
       </details>
       <details>
-        <summary>Is Torbuddy affiliated with TorBox?</summary>
+        <summary>Does the player use third-party subtitle sites?</summary>
         <p>
-          No. Torbuddy is an independent, unofficial client. It is not affiliated with,
+          No. The player reads the audio and subtitle tracks embedded in the file and sibling
+          subtitle files from the same TorBox download. It never contacts a third-party
+          subtitle provider.
+        </p>
+      </details>
+      <details>
+        <summary>Is TorBuddy affiliated with TorBox?</summary>
+        <p>
+          No. TorBuddy is an independent, unofficial client. It is not affiliated with,
           endorsed by, or sponsored by TorBox. TorBox is a trademark of its respective owner
           and is used only to describe the service the app connects to.
         </p>
@@ -227,8 +266,8 @@
     <!-- ------------------------------------------------------------ closing -->
     <section class="closing">
       <div>
-        <h2>Torbuddy</h2>
-        <p>Unofficial client · © 2024–{{ year }} Massimiliano Sartore</p>
+        <h2>TorBuddy</h2>
+        <p>Unofficial client · © 2026 Massimiliano Sartore</p>
         <p class="closing-links">
           <a href="/projects/torbuddy/privacy">Privacy policy</a>
           <span>·</span>
@@ -250,23 +289,22 @@
 <script setup>
 import { useHead } from "@unhead/vue";
 
-const year = new Date().getFullYear();
 const url = "https://msartore.dev/projects/torbuddy";
 const playUrl =
   "https://play.google.com/store/apps/details?id=dev.msartore.torbuddy";
 
-const title = "Torbuddy — an unofficial TorBox client for Android";
+const title = "TorBuddy — an unofficial TorBox client for Android";
 const description =
-  "Torbuddy is an independent, unofficial Android client for TorBox: browse torrents, Usenet and web downloads in one list, add magnet links and files, check the cache, stream with the built-in player and manage your account. Your API key stays in the Android Keystore.";
+  "TorBuddy is an independent, unofficial Android client for TorBox: browse torrents, Usenet and web downloads in one adaptive grid, add magnet links and files, check the cache, stream with the built-in Media3 player and manage your account. Your API key stays in the Android Keystore.";
 
 const faq = [
   {
-    q: "Is Torbuddy free?",
+    q: "Is TorBuddy free?",
     a: "Yes. The app is free and supported by Google AdMob advertising. Usage analytics and crash reports are optional, off by default, and can be changed in Account → Privacy.",
   },
   {
-    q: "Does Torbuddy provide or host downloads?",
-    a: "No. Torbuddy is a client: it connects to your own TorBox account and shows what TorBox provides. It does not host, index or distribute content, and you need a TorBox account to use it.",
+    q: "Does TorBuddy provide or host downloads?",
+    a: "No. TorBuddy is a client: it connects to your own TorBox account and shows what TorBox provides. It does not host, index or distribute content, and you need a TorBox account to use it.",
   },
   {
     q: "Where is my API key stored?",
@@ -274,11 +312,15 @@ const faq = [
   },
   {
     q: "Which Android versions are supported?",
-    a: "Android 7.0 and newer, on phones, tablets and foldables, with light and dark themes.",
+    a: "Android 7.0 and newer, on phones, tablets, foldables and wide windows. Navigation becomes a rail on larger screens, and rotation does not restart the current screen or playback.",
   },
   {
-    q: "Is Torbuddy affiliated with TorBox?",
-    a: "No. Torbuddy is an independent, unofficial client, not affiliated with, endorsed by, or sponsored by TorBox.",
+    q: "Does the player use third-party subtitle sites?",
+    a: "No. The player reads the audio and subtitle tracks embedded in the file and sibling subtitle files from the same TorBox download. It never contacts a third-party subtitle provider.",
+  },
+  {
+    q: "Is TorBuddy affiliated with TorBox?",
+    a: "No. TorBuddy is an independent, unofficial client, not affiliated with, endorsed by, or sponsored by TorBox.",
   },
 ];
 
@@ -290,7 +332,7 @@ useHead({
     {
       name: "keywords",
       content:
-        "Torbuddy, TorBox client, unofficial TorBox app, TorBox Android, torrent client Android, Usenet client Android, debrid client, magnet links, TorBox downloader",
+        "TorBuddy, TorBox client, unofficial TorBox app, TorBox Android, torrent client Android, Usenet client Android, debrid client, magnet links, TorBox downloader",
     },
     { property: "og:type", content: "website" },
     { property: "og:site_name", content: "msartore.dev" },
@@ -302,7 +344,7 @@ useHead({
     { property: "og:image:height", content: "750" },
     {
       property: "og:image:alt",
-      content: "Torbuddy banner showing the lime lightning buddy and the app home screen",
+      content: "TorBuddy banner showing the lime lightning buddy and the app home screen",
     },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: title },
@@ -310,7 +352,7 @@ useHead({
     { name: "twitter:image", content: "https://msartore.dev/torbuddy/banner.png" },
     {
       name: "twitter:image:alt",
-      content: "Torbuddy banner showing the lime lightning buddy and the app home screen",
+      content: "TorBuddy banner showing the lime lightning buddy and the app home screen",
     },
   ],
   script: [
@@ -319,8 +361,8 @@ useHead({
       textContent: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "MobileApplication",
-        name: "Torbuddy",
-        alternateName: "Torbuddy for TorBox",
+        name: "TorBuddy",
+        alternateName: "TorBuddy for TorBox",
         applicationCategory: "UtilitiesApplication",
         applicationSubCategory: "Download manager client",
         operatingSystem: "Android 7.0 and up",
@@ -330,18 +372,20 @@ useHead({
           "https://msartore.dev/torbuddy/home.png",
           "https://msartore.dev/torbuddy/files.png",
           "https://msartore.dev/torbuddy/detail.png",
+          "https://msartore.dev/torbuddy/add.png",
+          "https://msartore.dev/torbuddy/account.png",
         ],
         description,
         author: { "@type": "Person", name: "Massimiliano Sartore" },
         offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
         featureList: [
-          "Torrents, Usenet and web downloads in one filterable list",
+          "Torrents, Usenet and web downloads in one adaptive grid",
           "Add from a magnet link, .torrent, NZB file or hoster URL",
           "Check cached availability before adding a download",
-          "Resume, reannounce, stop seeding, tag, edit or delete transfers",
-          "Stream supported video in the built-in player",
+          "Built-in Media3 player with embedded audio and subtitle tracks",
+          "Picture-in-picture, gestures, speed and aspect controls",
+          "Phone, tablet, foldable and landscape layouts without restarting playback",
           "Save finished files to the Downloads folder",
-          "Open magnet and .torrent links from other apps",
           "API key encrypted with the Android Keystore",
         ],
       }),
@@ -365,7 +409,7 @@ useHead({
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Projects", item: "https://msartore.dev/" },
-          { "@type": "ListItem", position: 2, name: "Torbuddy", item: url },
+          { "@type": "ListItem", position: 2, name: "TorBuddy", item: url },
         ],
       }),
     },
@@ -374,6 +418,141 @@ useHead({
 </script>
 
 <style scoped lang="scss">
+@font-face {
+  font-family: "TorBuddy Display";
+  src: url("/torbuddy/fonts/alata_regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TorBuddy Sans";
+  src: url("/torbuddy/fonts/instrument_sans_regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TorBuddy Sans";
+  src: url("/torbuddy/fonts/instrument_sans_medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TorBuddy Sans";
+  src: url("/torbuddy/fonts/instrument_sans_semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TorBuddy Sans";
+  src: url("/torbuddy/fonts/instrument_sans_bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+.site.torbuddy {
+  --accent: #68dba9;
+  --accent-ink: #003825;
+  --accent-wash: rgba(104, 219, 169, 0.12);
+  --accent-2: #68dba9;
+  --accent-2-wash: rgba(104, 219, 169, 0.28);
+  --panel: #171d19;
+  --panel-2: #1b211d;
+  --line: #2b3530;
+  --line-strong: #3d4a42;
+  --text: #dee4de;
+  --title: #f2f7f3;
+  --dim: #bccac0;
+  --mute: #8f9f95;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  border: 1px solid var(--line);
+  border-radius: 32px;
+  background:
+    radial-gradient(120% 80% at 12% 0%, rgba(104, 219, 169, 0.1), transparent 58%),
+    radial-gradient(90% 80% at 100% 100%, rgba(104, 219, 169, 0.06), transparent 60%),
+    #0f1511;
+  font-family: "TorBuddy Sans", var(--sans);
+}
+
+.torbuddy h1,
+.torbuddy h2,
+.torbuddy h3 {
+  font-family: "TorBuddy Display", var(--sans);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.torbuddy .brand-mark {
+  width: 96px;
+  height: 96px;
+}
+
+.torbuddy .eyebrow {
+  color: var(--accent);
+}
+
+.torbuddy .hints li::before {
+  background: var(--accent);
+}
+
+.torbuddy .btn {
+  border-radius: 999px;
+}
+
+.torbuddy .btn-primary {
+  border-color: transparent;
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.torbuddy .btn-primary:hover {
+  background: #7ee8ba;
+  color: var(--accent-ink);
+}
+
+.torbuddy .strip,
+.torbuddy .closing {
+  border-radius: 22px;
+  background: var(--panel);
+}
+
+.torbuddy .also-grid .cell {
+  border-radius: 22px;
+  background: var(--panel);
+}
+
+.torbuddy .phone {
+  padding: 8px;
+  border-color: var(--line-strong);
+  border-radius: 34px;
+  background: linear-gradient(180deg, #1b211d, #0a0f0c);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.05) inset,
+    0 28px 60px -30px rgba(0, 0, 0, 0.9);
+}
+
+.torbuddy .phone img {
+  border-radius: 27px;
+}
+
+.torbuddy .closing-links a,
+.torbuddy .strip a {
+  color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .site.torbuddy {
+    margin: 0;
+    border-right: 0;
+    border-left: 0;
+    border-radius: 0;
+  }
+}
+
 /* hero: copy beside the phone */
 .hero {
   display: grid;

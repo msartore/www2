@@ -58,7 +58,7 @@ import banner1 from "~/assets/banner1.png";
 import banner4 from "~/assets/banner4.png";
 import bannerApkm from "~/assets/banner-apkm.png";
 import bannerOpenColorHub from "~/assets/banner-opencolorhub.png";
-import bannerTorbuddy from "~/assets/banner-torbuddy.png";
+import bannerTorBuddy from "~/assets/banner-torbuddy.png";
 import Icon from "~/components/Icon.vue";
 import MobileMenu from "~/components/MobileMenu.vue";
 import { isDark, toggleDark } from "~/composables";
@@ -109,10 +109,10 @@ const pages = ref([
         img: bannerOpenColorHub,
       },
       {
-        label: "Torbuddy",
+        label: "TorBuddy",
         path: "/projects/torbuddy",
         index: "4",
-        img: bannerTorbuddy,
+        img: bannerTorBuddy,
       },
     ],
   },

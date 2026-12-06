@@ -1,12 +1,12 @@
 <template>
   <div class="site legal">
     <div class="prose">
-  <h1>Torbuddy | Terms &amp; Conditions</h1>
+  <h1>TorBuddy | Terms &amp; Conditions</h1>
 
   <p>
-    These Terms and Conditions apply to Torbuddy (the "Application"), an
+    These Terms and Conditions apply to TorBuddy (the "Application"), an
     independent, unofficial Android client for TorBox, operated by Massimiliano
-    Sartore (the "Service Provider"). Torbuddy is not affiliated with, endorsed
+    Sartore (the "Service Provider"). TorBuddy is not affiliated with, endorsed
     by, or sponsored by TorBox. By downloading or using the Application, you
     agree to these Terms. Please read them before using the Application.
   </p>
@@ -23,7 +23,7 @@
   <h2>Your TorBox account</h2>
 
   <p>
-    Torbuddy is a client for TorBox and requires your own TorBox account in good
+    TorBuddy is a client for TorBox and requires your own TorBox account in good
     standing. Your relationship for the TorBox service is with TorBox, under
     TorBox's own terms and privacy policy. The Service Provider is not a party
     to that relationship and cannot create, restore, modify, or delete your
@@ -191,7 +191,7 @@
     code, design, trademarks, logos, and branding. Nothing in these Terms grants
     you a right to use the Service Provider's trademarks or branding. TorBox and
     related marks are the property of their respective owner and are used only
-    to describe compatibility; Torbuddy is not affiliated with TorBox.
+    to describe compatibility; TorBuddy is not affiliated with TorBox.
   </p>
   <p>
     The Application includes third-party components distributed under their own
@@ -312,18 +312,18 @@
 import { useHead } from "@unhead/vue";
 
 useHead({
-  title: "Terms & Conditions | Torbuddy",
+  title: "Terms & Conditions | TorBuddy",
   meta: [
     {
       name: "description",
       content:
-        "Terms and conditions for Torbuddy, an unofficial Android client for TorBox.",
+        "Terms and conditions for TorBuddy, an unofficial Android client for TorBox.",
     },
-    { property: "og:title", content: "Terms & Conditions | Torbuddy" },
+    { property: "og:title", content: "Terms & Conditions | TorBuddy" },
     {
       property: "og:description",
       content:
-        "Terms and conditions for Torbuddy, an unofficial Android client for TorBox.",
+        "Terms and conditions for TorBuddy, an unofficial Android client for TorBox.",
     },
     { property: "og:type", content: "website" },
     {

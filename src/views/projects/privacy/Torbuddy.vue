@@ -1,13 +1,13 @@
 <template>
   <div class="site legal">
     <div class="prose">
-  <h1>Torbuddy | Privacy Policy</h1>
+  <h1>TorBuddy | Privacy Policy</h1>
 
   <p>
-    This Privacy Policy applies to Torbuddy (the "Application"), an independent,
+    This Privacy Policy applies to TorBuddy (the "Application"), an independent,
     unofficial Android client for TorBox, operated by Massimiliano Sartore (the
     "Service Provider"). The Application is provided at no cost and on an "AS
-    IS" basis. Torbuddy is not affiliated with, endorsed by, or sponsored by
+    IS" basis. TorBuddy is not affiliated with, endorsed by, or sponsored by
     TorBox.
   </p>
 
@@ -26,7 +26,7 @@
   <h2>Summary</h2>
 
   <p>
-    Torbuddy has no account system of its own. You sign in with your own TorBox
+    TorBuddy has no account system of its own. You sign in with your own TorBox
     account, and the Application talks directly to the TorBox API. The Service
     Provider does not operate a server that receives your TorBox credentials,
     your transfers, or the files you download. Your API key is stored only on
@@ -77,7 +77,7 @@
   <h2>Information sent to TorBox</h2>
 
   <p>
-    Torbuddy is a client for a service you already have. Every action you take
+    TorBuddy is a client for a service you already have. Every action you take
     in the Application is sent directly to TorBox at
     <strong>api.torbox.app</strong> over HTTPS, authenticated with your API key.
     Depending on what you do, this includes:
@@ -576,7 +576,7 @@
   <h2>Children</h2>
 
   <p>
-    Torbuddy is not directed to children under 16, or the higher age of digital
+    TorBuddy is not directed to children under 16, or the higher age of digital
     consent required by applicable law. The Service Provider does not knowingly
     collect personal information from children in violation of applicable law.
     If you are a parent or guardian and believe a child has provided personal
@@ -635,18 +635,18 @@
 import { useHead } from "@unhead/vue";
 
 useHead({
-  title: "Privacy Policy | Torbuddy",
+  title: "Privacy Policy | TorBuddy",
   meta: [
     {
       name: "description",
       content:
-        "Privacy policy for Torbuddy, an unofficial Android client for TorBox: local credentials, direct TorBox connections, optional Firebase diagnostics, and US state privacy rights.",
+        "Privacy policy for TorBuddy, an unofficial Android client for TorBox: local credentials, direct TorBox connections, optional Firebase diagnostics, and US state privacy rights.",
     },
-    { property: "og:title", content: "Privacy Policy | Torbuddy" },
+    { property: "og:title", content: "Privacy Policy | TorBuddy" },
     {
       property: "og:description",
       content:
-        "Privacy policy for Torbuddy, an unofficial Android client for TorBox.",
+        "Privacy policy for TorBuddy, an unofficial Android client for TorBox.",
     },
     { property: "og:type", content: "website" },
     {

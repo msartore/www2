@@ -147,7 +147,7 @@ const taglines = {
   Ares: "local file sharing, no cloud",
   APKM: "the APK workbench, on your phone",
   OpenColorHub: "fans and 200 LEDs, without the vendor client",
-  Torbuddy: "your TorBox queue, on your phone",
+  TorBuddy: "your TorBox queue, on your phone",
 };
 
 const message = ref("hi, I'm Massimiliano");
