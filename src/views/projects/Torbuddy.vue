@@ -147,19 +147,19 @@
     <!-- ------------------------------------------------------------ account -->
     <section id="account" class="feature is-reverse">
       <div class="feature-copy">
-        <p class="eyebrow">04 — Account</p>
+        <p class="eyebrow">04 — Settings &amp; Account</p>
         <h2>Your plan, at a glance.</h2>
         <p>
-          Open Account for plan, slots, storage and the renewal date, then expand Details or
-          Usage when you need the full picture. Privacy choices, notification permission and
-          the installed app version live here too, with the same quiet footer as the rest of
-          the app.
+          Settings shows an account summary card that leads to the full Account screen: plan,
+          slots, storage and the renewal date, with Details and Usage to expand. Notifications,
+          Privacy and About each open their own screen, and sign-out plus the installed version
+          sit at the bottom of Settings.
         </p>
         <ul class="ticks">
-          <li>Plan, slots, used storage and renewal date</li>
-          <li>Downloaded, uploaded, ratio and this month's usage</li>
-          <li>Privacy settings, notification permission and ad consent</li>
-          <li>Installed version, copyright and the official sign-out flow</li>
+          <li>Account: plan, slots, used storage, renewal date and usage</li>
+          <li>Notifications: permission, background checks and check period</li>
+          <li>Privacy: diagnostics, ad privacy, policy and terms</li>
+          <li>About: developer, contact, legal and open-source licenses</li>
         </ul>
       </div>
       <figure class="phone">
@@ -216,7 +216,7 @@
         <summary>Is TorBuddy free?</summary>
         <p>
           Yes. The app is free and supported by Google AdMob advertising. Usage analytics and
-          crash reports are optional, off by default, and can be changed in Account → Privacy.
+          crash reports are optional, off by default, and can be changed in Settings → Privacy.
         </p>
       </details>
       <details>
@@ -300,7 +300,7 @@ const description =
 const faq = [
   {
     q: "Is TorBuddy free?",
-    a: "Yes. The app is free and supported by Google AdMob advertising. Usage analytics and crash reports are optional, off by default, and can be changed in Account → Privacy.",
+    a: "Yes. The app is free and supported by Google AdMob advertising. Usage analytics and crash reports are optional, off by default, and can be changed in Settings → Privacy.",
   },
   {
     q: "Does TorBuddy provide or host downloads?",

@@ -14,10 +14,9 @@
   <h2>Eligibility</h2>
 
   <p>
-    You must be legally permitted to use the Application in your jurisdiction.
-    The Application is not directed to children under 16, or the higher age of
-    digital consent required by applicable law. If you are below that age, a
-    parent or legal guardian must review and accept these Terms on your behalf.
+    You must be at least 18 years old and legally permitted to use the
+    Application in your jurisdiction. The Application is not directed to anyone
+    under 18.
   </p>
 
   <h2>Your TorBox account</h2>
@@ -152,10 +151,12 @@
     The Application is free of charge and supported by advertising served by
     Google AdMob. Ads may be personalized or non-personalized; where required,
     consent is requested through Google's consent message before personalized
-    ads are shown, and you can change your choices through the available consent
-    options and your Android ad settings. Usage analytics and crash reports are
+    ads are shown. Where Google's consent message applies, you can change your
+    choices in <strong>Settings → Privacy → Advertising privacy</strong>. You can
+    also opt out of personalized ads and ad-data sharing in your Android ad
+    settings. Usage analytics and crash reports are
     optional, start disabled, and can be turned on or off during the first-run
-    privacy choices or later in <strong>Account → Privacy</strong>. The Service
+    privacy choices or later in <strong>Settings → Privacy</strong>. The Service
     Provider may introduce paid features or other changes in a future version.
     Any such change will be described in the Application or the store listing,
     and consent will be requested where the law requires it.
@@ -197,7 +198,16 @@
     The Application includes third-party components distributed under their own
     licences, including Tabler Icons (MIT), the Alata, Instrument Sans and Source
     Code Pro fonts (SIL Open Font License 1.1), qrose (Apache License 2.0), and
-    an illustration from undraw.co. Those licences continue to apply.
+    an illustration from undraw.co. Those licences continue to apply. The
+    components and their licence links are listed in the Application under
+    <strong>Settings → Privacy → Open source licenses</strong>, and the full
+    texts are available at
+    <a
+      href="https://msartore.dev/torbuddy/licenses.txt"
+      target="_blank"
+      rel="noopener noreferrer"
+      >msartore.dev/torbuddy/licenses.txt</a
+    >.
   </p>
 
   <h2>Disclaimer of warranties</h2>
@@ -296,14 +306,16 @@
     effect is deemed acceptance of the updated Terms.
   </p>
 
-  <p>These Terms and Conditions are effective as of 2026-11-29.</p>
+  <p>These Terms and Conditions are effective as of 2026-12-09.</p>
 
   <h2>Contact</h2>
 
   <p>
-    Questions about these Terms may be sent to the Service Provider at
-    <a href="mailto:me@msartore.dev">me@msartore.dev</a>.
+    Massimiliano Sartore<br />
+    Email: <a href="mailto:me@msartore.dev">me@msartore.dev</a><br />
+    Italy; postal address available on request.
   </p>
+  <p>Questions about these Terms may be sent to the address above.</p>
     </div>
   </div>
   </template>

@@ -40,7 +40,7 @@
     shown. Usage analytics and crash reports are provided by Google Firebase,
     are <strong>off by default</strong>, and run only if you turn them on during
     the first-run privacy choices or later in
-    <strong>Account → Privacy</strong>.
+    <strong>Settings → Privacy</strong>.
   </p>
 
   <h2>Signing in with your TorBox account</h2>
@@ -117,16 +117,18 @@
     </li>
     <li>
       <strong>Preferences and privacy choices.</strong> Display settings, list
-      filters, sort order, the terms acceptance and the two diagnostic choices
-      are stored locally. They are removed when you clear the Application's data
-      or uninstall it.
+      filters, sort order, notification settings, the terms acceptance and its
+      version, the two diagnostic choices and the last-seen notification
+      identifier are stored locally. They are removed when you clear the
+      Application's data or uninstall it.
     </li>
     <li>
       <strong>Clipboard suggestion.</strong> When you open the Add download
       sheet, the Application reads the clipboard once to see whether it contains
-      a magnet link or a supported URL, and offers to paste it. The value stays
-      in memory while the sheet is open, is not stored, and is sent to TorBox
-      only if you choose to add it.
+      a magnet link or a supported URL, and offers to paste it. It also reads the
+      clipboard only when you tap <strong>Paste</strong> in the cache-check
+      sheet. Values stay in memory while the sheet is open, are not stored, and
+      are sent to TorBox only if you choose to submit them.
     </li>
     <li>
       <strong>Files you choose.</strong> A <code>.torrent</code> or
@@ -145,9 +147,14 @@
     </li>
     <li>
       <strong>Notifications.</strong> On Android 13 and above the Application
-      asks for notification permission after sign-in so download progress and
+      asks for notification permission after sign-in, or later from
+      <strong>Settings → Notifications</strong>, so download progress and
       completion can be surfaced. Declining it does not prevent you from
-      browsing or managing your transfers.
+      browsing or managing your transfers. While background notifications are
+      enabled, the Application periodically contacts TorBox in the background to
+      check for new notifications using the interval selected in
+      <strong>Settings → Notifications</strong>; you can turn this off or change
+      the interval there at any time.
     </li>
   </ul>
 
@@ -196,7 +203,7 @@
   <p>
     Firebase Analytics and Firebase Crashlytics are optional. Both are off
     until you enable them, either during the first-run privacy choices or later
-    in <strong>Account → Privacy</strong>, and you can turn either of them off
+    in <strong>Settings → Privacy</strong>, and you can turn either of them off
     again at any time there. When a choice is off, the corresponding SDK does
     not collect or upload data.
   </p>
@@ -208,16 +215,18 @@
     installation identifier and app-instance identifier, the app version, the
     device model, the operating-system version, language and locale, your IP
     address (from which Google may derive an approximate, city-level location),
-    install-referrer information, and app lifecycle events such as first open,
-    session start, app update and app removal. The Application may also record
-    the diagnostic choices you made, so the effect of the privacy screen can be
-    measured.
+    install-referrer information, app lifecycle events such as first open,
+    session start, app update and app removal, and the name of the app screen
+    you open (for example Terms, Privacy, Sign in, Home, Files or Settings).
+    Screen names are fixed labels; they never contain a transfer or file name.
+    The Application may also record the diagnostic choices you made, so the
+    effect of the privacy screen can be measured.
   </p>
   <p>
     The Application does not send your TorBox account details, your API key,
-    transfer names, magnet links, file names, file contents, screen views, or
-    your TorBox usage to Firebase Analytics. Firebase Analytics is configured
-    not to collect the Android advertising ID. Event data is retained according
+    transfer names, magnet links, file names, file contents, or your TorBox
+    usage to Firebase Analytics. Firebase Analytics is configured not to
+    collect the Android advertising ID. Event data is retained according
     to the Firebase project's Google Analytics settings, currently 2 months,
     after which it is deleted or aggregated.
   </p>
@@ -265,11 +274,13 @@
     privacy policies. Where required, including in the European Economic Area,
     the United Kingdom and Switzerland, a Google-certified consent message is
     presented before personalized advertising and the use of advertising
-    identifiers. Where the consent options are available, you can change your
-    choices in the Application. You can also reset or delete your advertising ID
-    and opt out of personalized advertising in your Android settings. If you opt
-    out of personalized ads, you may still see non-personalized ads that use
-    limited data for frequency capping, measurement and fraud prevention.
+    identifiers. Where Google's consent message applies, you can change or
+    withdraw your consent at any time in
+    <strong>Settings → Privacy → Advertising privacy</strong>. You can also reset
+    or delete your advertising ID and opt out of personalized advertising in
+    your Android settings. If you opt out of personalized ads, you may still see
+    non-personalized ads that use limited data for frequency capping,
+    measurement and fraud prevention.
   </p>
 
   <p>
@@ -311,8 +322,8 @@
     <li>
       It does not sell your personal data or share it for payment. When ads are
       shown, AdMob may share ad-related identifiers as described above; you can
-      opt out of personalized ads through the consent choices and Android ad
-      settings.
+      opt out of personalized ads through the in-app consent choices where
+      available and Android ad settings.
     </li>
     <li>
       It does not use automated decision-making that produces legal or
@@ -327,8 +338,9 @@
   <h2>Legal bases for processing</h2>
 
   <p>
-    Where the GDPR applies, the Service Provider relies on the following lawful
-    bases for the limited processing it performs:
+    Where the EU GDPR, the UK GDPR or the Swiss Federal Act on Data Protection
+    (FADP) applies, the Service Provider relies on the following lawful bases
+    for the limited processing it performs:
   </p>
   <ul>
     <li>
@@ -337,7 +349,7 @@
       message where required; usage analytics through Firebase Analytics; and
       crash reporting through Firebase Crashlytics. Analytics and crash reports
       are off by default and can be enabled or disabled at any time in
-      <strong>Account → Privacy</strong>. Ad consent choices can be changed
+      <strong>Settings → Privacy</strong>. Ad consent choices can be changed
       through the consent options and your Android ad settings. You may withdraw
       consent at any time without affecting processing carried out before
       withdrawal.
@@ -365,9 +377,11 @@
 
   <ul>
     <li>
-      The encrypted API key, local preferences and privacy choices remain on
-      your device until you sign out, clear the Application's data, or uninstall
-      it.
+      The encrypted API key and any pending device code remain on your device
+      until you sign out, clear the Application's data, or uninstall it. Other
+      local preferences, privacy choices, notification settings and the terms
+      acceptance remain until you clear the Application's data or uninstall the
+      Application.
     </li>
     <li>
       Downloads you save remain in your device's Downloads folder until you
@@ -400,13 +414,15 @@
   <h2>Your rights and deletion requests</h2>
 
   <p>
-    Depending on your location, you may have the right to access, correct,
-    delete, restrict, or object to the processing of your personal data, to
-    receive a portable copy, to withdraw consent, and to lodge a complaint with
-    a data-protection authority. You can exercise these rights by contacting
+    Depending on your location, including under the EU GDPR, the UK GDPR or the
+    Swiss FADP, you may have the right to access, correct, delete, restrict, or
+    object to the processing of your personal data, to receive a portable copy,
+    to withdraw consent, and to lodge a complaint with a data-protection
+    authority. You can exercise these rights by contacting
     <a href="mailto:me@msartore.dev">me@msartore.dev</a>, by changing the
-    analytics and crash-report choices in <strong>Account → Privacy</strong>,
-    or, where available, through the ad consent options in the Application.
+    analytics and crash-report choices in <strong>Settings → Privacy</strong>,
+    or, where Google requires a consent message, through
+    <strong>Settings → Privacy → Advertising privacy</strong>.
     The Service Provider may ask you to verify your identity and will respond
     within the time required by law, generally one month.
   </p>
@@ -435,11 +451,13 @@
       periods still apply.
     </li>
     <li>
-      <strong>Advertising.</strong> AdMob data is held by Google. You can change
-      your consent choices in the Application, reset or delete your advertising
-      ID and opt out of personalized advertising in Android settings, and ask
-      Google or the Service Provider to delete or limit advertising data.
-      Opting out of personalized ads does not remove all ads.
+      <strong>Advertising.</strong> AdMob data is held by Google. Where Google's
+      consent message applies, you can change your consent choices in
+      <strong>Settings → Privacy → Advertising privacy</strong>. You can also
+      reset or delete your advertising ID and opt out of personalized
+      advertising in Android settings, and ask Google or the Service Provider to
+      delete or limit advertising data. Opting out of personalized ads does not
+      remove all ads.
     </li>
     <li>
       <strong>Correspondence.</strong> Emails you send can be deleted on
@@ -468,10 +486,8 @@
 
   <p>
     This section applies to residents of California and other US states with
-    comprehensive privacy laws, including Colorado, Connecticut, Virginia, Utah,
-    Texas, Oregon and Montana, where those laws apply. It describes the
-    personal information the Service Provider processes and the rights you may
-    have.
+    comprehensive privacy laws, where those laws apply. It describes the personal
+    information the Service Provider processes and the rights you may have.
   </p>
 
   <h3>Categories of personal information</h3>
@@ -489,9 +505,9 @@
     <li>
       <strong>Internet or other electronic network activity information</strong>:
       app lifecycle events such as first open, session start, app update and app
-      removal; the terms-acceptance, privacy-choice and ad-consent events; ad
-      impressions, taps and video views; and, when crash reports are on, crash
-      logs, stack traces and diagnostic logs.
+      removal; the terms-acceptance and privacy-choice events; the name of the
+      app screen you open; ad impressions, taps and video views; and, when crash
+      reports are on, crash logs, stack traces and diagnostic logs.
     </li>
     <li>
       <strong>Device and app information</strong>: device model, operating-system
@@ -518,10 +534,24 @@
     valuable consideration. When ads are shown, Google AdMob may share
     identifiers, approximate location, app interactions and diagnostics for
     cross-context behavioral advertising (targeted ads), ad measurement and
-    fraud prevention. You can opt out of personalized advertising through the ad
-    consent choices in the Application and through your Android ad settings,
-    including resetting or deleting your advertising ID and opting out of
-    personalized ads. If you opt out, you may still see non-personalized ads.
+    fraud prevention. Under California law, that can amount to "sharing" for
+    cross-context behavioral advertising even when no money changes hands.
+  </p>
+  <p>
+    <strong>Do Not Sell or Share My Personal Information.</strong> The Service
+    Provider does not sell personal information. Where Google's consent message
+    applies (for example in the EEA, the UK or Switzerland, and any US state
+    configured in AdMob), use the consent choices in
+    <strong>Settings → Privacy → Advertising privacy</strong> to opt out of
+    personalized advertising and ad-data sharing. You can also delete or reset
+    your advertising ID and opt out of personalized ads in your Android
+    settings; the Application and the Google Mobile Ads SDK honour those Android
+    controls. You can also email
+    <a href="mailto:me@msartore.dev">me@msartore.dev</a> to exercise a US privacy
+    right. Because TorBuddy is an Android app and not a browser, it does not
+    receive browser-based Global Privacy Control signals. If you opt out, you
+    may still see non-personalized ads that use limited data for frequency
+    capping, measurement and fraud prevention.
   </p>
 
   <h3>Your US privacy rights</h3>
@@ -533,8 +563,9 @@
     <li>correct inaccurate personal information;</li>
     <li>
       opt out of the sale or sharing of personal information for targeted
-      advertising through the ad consent choices and Android ad settings;
-      opting out may still result in non-personalized ads;
+      advertising through <strong>Settings → Privacy → Advertising
+      privacy</strong> and your Android ad settings; opting out may still result
+      in non-personalized ads;
     </li>
     <li>
       limit the use and disclosure of sensitive personal information (not
@@ -576,9 +607,9 @@
   <h2>Children</h2>
 
   <p>
-    TorBuddy is not directed to children under 16, or the higher age of digital
-    consent required by applicable law. The Service Provider does not knowingly
-    collect personal information from children in violation of applicable law.
+    TorBuddy is not directed to anyone under 18. The Service Provider does not
+    knowingly collect personal information from children in violation of
+    applicable law.
     If you are a parent or guardian and believe a child has provided personal
     information, contact
     <a href="mailto:me@msartore.dev">me@msartore.dev</a> so that the necessary
@@ -603,9 +634,10 @@
   <p>
     TorBox and Google may process data on servers outside your country,
     including in the United States, under their own transfer mechanisms. Where
-    the GDPR applies, Google relies on mechanisms such as the EU-US Data Privacy
-    Framework, Standard Contractual Clauses, or other safeguards recognised
-    under GDPR Chapter V.
+    the EU GDPR, the UK GDPR or the Swiss FADP applies, Google relies on
+    mechanisms such as the EU-US Data Privacy Framework, the UK Extension to
+    that framework, Standard Contractual Clauses, the UK International Data
+    Transfer Addendum, or other safeguards recognised under those laws.
   </p>
 
   <h2>Changes to this policy</h2>
@@ -618,14 +650,18 @@
     <a href="mailto:me@msartore.dev">me@msartore.dev</a>.
   </p>
 
-  <p>This Privacy Policy is effective as of 2026-11-29.</p>
+  <p>This Privacy Policy is effective as of 2026-12-15.</p>
 
   <h2>Contact</h2>
 
   <p>
+    Massimiliano Sartore<br />
+    Email: <a href="mailto:me@msartore.dev">me@msartore.dev</a><br />
+    Italy; postal address available on request.
+  </p>
+  <p>
     Questions about this Privacy Policy, or requests concerning your data, may
-    be sent to
-    <a href="mailto:me@msartore.dev">me@msartore.dev</a>.
+    be sent to the address above.
   </p>
     </div>
   </div>
@@ -640,7 +676,7 @@ useHead({
     {
       name: "description",
       content:
-        "Privacy policy for TorBuddy, an unofficial Android client for TorBox: local credentials, direct TorBox connections, optional Firebase diagnostics, and US state privacy rights.",
+        "Privacy policy for TorBuddy, an unofficial Android client for TorBox: local credentials, direct TorBox connections, optional Firebase diagnostics, and EU, UK, Swiss and US state privacy rights.",
     },
     { property: "og:title", content: "Privacy Policy | TorBuddy" },
     {
